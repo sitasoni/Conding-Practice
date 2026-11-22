@@ -5,13 +5,12 @@ public class NumberPrime {
         int num = 5;
         boolean isPrime = true;
 
-        for(int i = 2; i < num; i++ ){
-            if(num % i == 0) 
+        for (int i = 2; i < num; i++) {
+            if (num % i == 0) {
                 isPrime = false;
-            break;
+                break;
+            }
         }
-        System.out.println(num + (isPrime? " is prime." : " is not prime."));
-
-
+        System.out.println(num + (isPrime ? " is prime." : " is not prime."));
     }
 }
