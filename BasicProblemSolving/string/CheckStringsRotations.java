@@ -7,7 +7,7 @@ public class CheckStringsRotations {
 
         boolean isRoration = false;
         if(str1.length() == str2.length()) {
-            String str = str1 + str1;
+            String str = str1 + str2;
             isRoration = str.contains(str2);
         }
         System.out.println( isRoration? "Yes" : "No");

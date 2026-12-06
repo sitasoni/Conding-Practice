@@ -1,0 +1,19 @@
+Array learning roadmap
+
+1. Array fundamentals
+   Declaration, initialization, indexing, traversal, input/output.
+
+2. Basic Array problems
+   Sum, average, minimum, maximum, even/odd elements.
+
+3. Searching and frequency
+   Linear search, duplicates, frequency, missing numbers.
+
+4. Array manipulation
+   Reverse, copy, rotate, insert and delete elements.
+
+5. Intermediate problems
+   Second largest, remove duplicates, merge arrays, move zeros.
+
+6. 2D Arrays
+   Matrix traversal, addition, transpose and diagonal operations.

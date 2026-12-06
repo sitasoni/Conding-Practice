@@ -1,11 +1,8 @@
 package BasicProblemSolving.string;
 
-import javax.swing.text.html.StyleSheet;
-
-public class VowelConsonant {
+public class CountVowelConsonant {
     public static void main(String[] args) {
         String str = "Hello Java";
-        System.out.println(str);
         int vowel = 0, consonant = 0;
 
         for(int i = 0; i < str.length(); i++){
